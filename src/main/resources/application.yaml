@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: spring.boot.enterprise
+  profiles:
+    active: "dev"
+
+company:
+  code: MUH
+  name: Multi Usaha Hebat
+  timezone: Asia/Jakarta
+
+database:
+  host: localhost
+  port: 5432
+  username: postgres
+  password: password
+
+mail:
+  enabled: true
+  host: smtp.gmail.com
+  port: 587
+
+features:
+  attendance: true
+  direct-selling: true
+  loyalty: false
+
+sales:
+  route:
+    max-outlet-per-route: 250
